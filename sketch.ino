@@ -5,8 +5,8 @@ void setup() {
 }
 void loop() {
   digitalWrite(LED_PIN, OUTPUT);
-  delay(1000);
+  delay(100);
 
   digitalWrite(LED_PIN, LOW);
-  delay(1000);
+  delay(900);
 }
